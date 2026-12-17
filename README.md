@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [SDWebImage](https://github.com/SDWebImage) project's [SDWebImage](https://github.com/SDWebImage/SDWebImage). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 <p align="center" >
   <img src="https://raw.githubusercontent.com/SDWebImage/SDWebImage/master/SDWebImage_logo.png" title="SDWebImage logo" float=left>
 </p>
